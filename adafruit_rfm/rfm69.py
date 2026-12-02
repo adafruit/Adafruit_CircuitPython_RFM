@@ -287,8 +287,9 @@ class RFM69(RFMSPI):
         self.disable_boost()
         # Enable payload ready interrupt for D0 line.
         self.dio_0_mapping = 0b01
-        # Enter RX mode (will clear FIFO!).
-        self.operation_mode = RX_MODE
+        # if already in RX_MODE - do not reset to avoid FIFO Flush
+        if self.operation_mode != RX_MODE:
+            self.operation_mode = RX_MODE
 
     def transmit(self) -> None:
         """Transmit a packet which is queued in the FIFO.  This is a low level function for
