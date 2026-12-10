@@ -59,7 +59,7 @@ rfm.encryption_key = None
 # Enable fixed length packets
 rfm.packet_format = 0
 rfm.payload_length = 20
-rfm.crc = False
+rfm.enable_crc = False
 rfm.crc_auto_clear_off = True
 rfm.radiohead = False
 

@@ -76,7 +76,7 @@ rfm.dc_free = 0
 rfm.rx_bw_dcc_freq = 0b010
 rfm.rx_bw_mantissa = 0b0
 rfm.rx_bw_exponent = 0b0
-rfm.crc = False
+rfm.enable_crc = False
 rfm.crc_auto_clear_off = True
 rfm.radiohead = False
 # Wait to receive packets.
